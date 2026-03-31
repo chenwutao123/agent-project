@@ -1,1 +1,2 @@
-print("Hello, Agentic Engineering! 这是我的第一个智能体脚本。")
+config = "小明的神级配置"
+print("Hello, Agent!")
